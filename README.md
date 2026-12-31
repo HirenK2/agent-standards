@@ -5,9 +5,36 @@ it without being told in every session, and a script checks the parts a script c
 
 Written for Unity and C#. The core rules apply to any language.
 
+## What the rules cover
+
+| Area | Examples |
+| --- | --- |
+| Design | Clean Code, SOLID, KISS, DRY, nothing built without a current need, folders by feature |
+| Writing | No explanatory comments, no magic numbers, guard clauses, one fact in one place |
+| Working | Confirm architecture decisions first, stay inside the task, report what was not tested |
+| Unity and C# | Region layout, naming, braces, serialized fields, events, debug guards, prefab changes |
+
+The lint script checks comments, braces, regions, unguarded `Debug.Log` and debug UI, device
+local time, `FormerlySerializedAs`, asset menu paths and components added to prefab instances in
+scenes. The rest is for the agent and the reviewer.
+
+These are one developer's preferences. Read [core.md](standards/core.md) and
+[unity-csharp.md](standards/unity-csharp.md) and change what does not fit you.
+
+## Requirements
+
+- PowerShell 5.1 or later, for the installer.
+- Bash, for the lint script. On Windows it comes with [Git for Windows](https://git-scm.com/download/win):
+  run the script from Git Bash.
+- Git, only if you use `-Private`.
+
 ## Install
 
-Get the kit: clone this repository, or use **Code, Download ZIP** and unzip it.
+Get the kit with the command below, or use **Code, Download ZIP** and unzip it.
+
+```bash
+git clone https://github.com/HirenK2/agent-standards.git
+```
 
 In PowerShell, from the kit folder:
 
@@ -24,7 +51,8 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1 "D:\path\to\your\project"
 On macOS or Linux, install [PowerShell](https://learn.microsoft.com/powershell/scripting/install/installing-powershell)
 and run `pwsh ./install.ps1 /path/to/your/project`.
 
-Then start a new agent session in the project.
+Then start a new agent session in the project. To check that it worked, ask the agent:
+"What coding standards do you see here?" It should list the rules above.
 
 | Option | What it does |
 | --- | --- |
