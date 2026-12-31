@@ -5,7 +5,8 @@ Where this project's own instructions say something different, the project wins.
 
 ### Before writing
 
-- Read the code around what you are changing and follow the patterns already there.
+- Read the code around what you are changing and follow the patterns already there. Where that
+  code breaks one of these rules, follow the rule in what you write and leave the old code alone.
 - Confirm architecture decisions before implementing them: a new class or interface, a new
   dependency between systems or assemblies, a change to how two systems communicate, or a
   change to a public API. An implementation detail of an agreed design needs no confirmation.
