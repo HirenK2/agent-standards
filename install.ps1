@@ -98,6 +98,7 @@ $createdAgentsFile = -not (Test-Path -LiteralPath $agentsFile)
 
 Copy-KitFolder (Join-Path $kit 'standards') (Join-Path $root '.agents/standards')
 Copy-Item -LiteralPath (Join-Path $kit 'VERSION') -Destination (Join-Path $root '.agents/standards/VERSION') -Force
+Copy-Item -LiteralPath (Join-Path $kit 'LICENSE') -Destination (Join-Path $root '.agents/standards/LICENSE') -Force
 
 $skill = Join-Path $kit 'skills/standards-review'
 Copy-KitFolder $skill (Join-Path $root '.agents/skills/standards-review')

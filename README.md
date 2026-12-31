@@ -78,3 +78,7 @@ those inside a project.
 
 Delete `.agents/standards`, `.agents/lint-scope`, both `standards-review` skill folders, the
 marked block in `AGENTS.md`, and the `@AGENTS.md` line in `CLAUDE.md` if the installer added it.
+
+## License
+
+[MIT](LICENSE). The installer puts a copy in `.agents/standards/`.
